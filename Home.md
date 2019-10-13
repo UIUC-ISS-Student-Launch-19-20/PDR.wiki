@@ -19,9 +19,10 @@ Follow the steps below, and you'll find yourself ready to write the PDR:
     2. Test if your installation has worked by navigating to the `PDR.tex` file you just cloned.
     3. Open this file in TeXStudio and press <kbd>F5</kbd>
     4. Your file should have successfully compiled, and you should see the result in the right panel.
+    5. (*macOS only*) At the end of your installation, TeXLive will ask you to add a folder to your `path` variable. Check [this tutorial](https://www.architectryan.com/2012/10/02/add-to-the-path-on-mac-os-x-mountain-lion/) on how to add this directory.
 
 7. (*optional*) Install [Visual Studio Code](https://code.visualstudio.com/) (VS Code) on your PC.
-    1. Download the (LaTeX Workshop)[https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop] extension.
+    1. Download the [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) extension.
     2. Navigate to your cloned PDR folder, and open `PDR.tex` in VS Code.
     3. Split the editor window by pressing <kbd>⊞ Windows</kbd>+<kbd>/</kbd> (or <kbd>⌘ Command</kbd>+<kbd>/</kbd>), and drag the PDR.pdf document to the right pane.
     4. Press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd> (<kbd>⌘ Command</kbd>+<kbd>⌥ Alt</kbd>+<kbd>B</kbd> on macOS) to build the document.
